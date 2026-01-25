@@ -14,7 +14,7 @@ VSC citation: [InternalBlue](https://darkmentor.com/bt.html#InternalBlue%20a%20B
 
 
 | Functionality | OCF   | Address to write (4 bytes) | Data to write (variable: 1-251 bytes)|
-| --- | --- | --- | --- |  --- |
+| --- | --- | --- | --- |  
 | Write RAM (`"Write_RAM"`) | 0x04C | Little-endian value. <p> E.g. 0x12, 0x34, 0x56, 0x78 = 0x78563412 | Byte array of data to write, up to 251 bytes | 
 
 Scapy definition:
