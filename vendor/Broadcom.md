@@ -37,7 +37,7 @@ bind_layers(HCI_Command_Hdr, HCI_Cmd_VSC_Broadcom_Write_Mem, ogf=0x3f, ocf=0x004
 (Currently unknown what kind of VSE this comes back in.)
 
 | Status (1 byte) |
-| --- | --- |
+| --- |
 | 0 = Success, <p> 0x01-0xFF = Failure |
 
 ---

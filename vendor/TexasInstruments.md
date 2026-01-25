@@ -101,7 +101,7 @@ bind_layers(HCI_Command_Hdr, HCI_Cmd_VSC_TI_Read_Mem, ogf=0x3f, ocf=0x0302)
 (Currently unknown what kind of VSE this comes back in.)
 
 | Status (1 byte) | Memory value (1, 2, 4 bytes) |
-| --- | --- | --- | --- |
+| --- | --- |
 | 0 = Success, <p> 0x01-0xFF = Failure | {Little-endian memory contents }|
 
 ---
